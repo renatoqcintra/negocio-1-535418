@@ -1,2 +1,3 @@
-# negocio-1-535418
-Negocio 1 — site gerado
+# Negocio 1
+
+Site gerado pela Fabrica.
